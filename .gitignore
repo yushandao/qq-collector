@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Runtime output
+logs/
+screenshots/
+
+# Browser profile / login state
+profiles/
+
+# State
+state/processed_urls.json
+
+# OS files
+.DS_Store
+Thumbs.db
