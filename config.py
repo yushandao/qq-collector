@@ -21,8 +21,8 @@ RunMode = Literal["open_only", "fill_only", "fill_and_submit"]
 RUN_MODE: Final[RunMode] = "fill_and_submit"
 
 # 固定填写内容
-USER_NAME: Final[str] = "洪宇航"
-USER_STUDENT_ID: Final[str] = "125106010777"
+USER_NAME: Final[str] = "猪猪侠"
+USER_STUDENT_ID: Final[str] = "777777777777"
 
 # ============================================================
 # 监听群配置
@@ -42,7 +42,7 @@ LISTEN_GROUP_IDS: Final[set[int]] = set()
 #     987654321: "测试群",
 # }
 GROUP_ID_NAME_MAP: Final[dict[int, str]] = {
-    931684045: "软件实践"
+    666666666: "软件实践"
 }
 
 # ============================================================
